@@ -19,9 +19,9 @@ An ecommerce store built with MERN stack, and utilizes third party API's. This e
 
 ## Demo
 
-This application is deployed on Vercel Please check it out :smile: [here](https://mern-store-gold.vercel.app).
+This application is deployed on Vercel Please check it out
 
-See admin dashboard [demo](https://mernstore-bucket.s3.us-east-2.amazonaws.com/admin.mp4)
+See admin dashboard
 
 ## Docker Guide
 
@@ -29,7 +29,7 @@ To run this project locally you can use docker compose provided in the repositor
 
 Clone the repository
 ```
-git clone https://github.com/mohamedsamara/mern-ecommerce.git
+git clone https://github.com/mariano279/mern-ecommerce.git
 ```
 
 Edit the dockercompose.yml file and update the the values for MONGO_URI and JWT_SECRET
@@ -46,7 +46,7 @@ docker-compose up
 * The seed command will create an admin user in the database
 * The email and password are passed with the command as arguments
 * Like below command, replace brackets with email and password. 
-* For more information, see code [here](server/utils/seed.js)
+* For more information, see code [here]
 
 ```
 npm run seed:db [email-***@****.com] [password-******] // This is just an example.
@@ -54,12 +54,12 @@ npm run seed:db [email-***@****.com] [password-******] // This is just an exampl
 
 ## Install
 
-`npm install` in the project root will install dependencies in both `client` and `server`. [See package.json](package.json)
+`npm install` in the project root will install dependencies in both `client` and `server`. [See package.json]
 
 Some basic Git commands are:
 
 ```
-git clone https://github.com/mohamedsamara/mern-ecommerce.git
+git clone https://github.com/mariano279/mern-ecommerce.git
 cd project
 npm install
 ```
@@ -68,14 +68,14 @@ npm install
 
 Create `.env` file for both client and server. See examples:
 
-[Frontend ENV](client/.env.example)
+[Frontend ENV]
 
-[Backend ENV](server/.env.example)
+[Backend ENV]
 
 
 ## Vercel Deployment
 
-Both frontend and backend are deployed on Vercel from the same repository. When deploying on Vercel, make sure to specifiy the root directory as `client` and `server` when importing the repository. See [client vercel.json](client/vercel.json) and [server vercel.json](server/vercel.json).
+Both frontend and backend are deployed on Vercel from the same repository. When deploying on Vercel, make sure to specifiy the root directory as `client` and `server` when importing the repository. See [client vercel.json] and [server vercel.json].
 
 ## Start development
 
